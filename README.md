@@ -9,7 +9,7 @@
 :white_check_mark: Licenciado en Informática  
 :white_check_mark: Profesor de Informática  
 :white_check_mark: Especialista en Cibercrimen  
-:arrow_right: Maestrando en Ciberdefensa y Ciberseguridad  
+:arrow_right: Maestrando en Ciberdefensa y Ciberseguridad  - en proceso de tesis
 
 
 <h3 align="left">Tecnologías:</h3>
